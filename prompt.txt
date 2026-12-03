@@ -1,0 +1,5 @@
+Bounty: Sell a Comb to a Bald Man in One Line (u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da), $2, free entry.
+Formula top 1: one line, 141 characters, 3 short staccato sentences, punch in the final clause, hyper-specific detail ($3.50, Yogyakarta, Mr. Hartono, 62, last Tuesday), zero em-dash, dead-straight sales pitch on the judge's own subject (comb to a bald man) per the kit brief.
+Entry text: One comb, $3.50, handmade in Yogyakarta, guaranteed for life. Mr. Hartono, 62, bought three last Tuesday: one for his eyebrows, one for hope.
+Program: main.py (stdlib only) writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt and chmods it 0644.
+Account: Akun 2 @wantorieta15, wallet adbmHyC8x5ZRYrQFBSi9uuaXpFRVs4CQQBsoEY5zGzk.
